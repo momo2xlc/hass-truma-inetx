@@ -3,7 +3,7 @@
 
 
 > ⚠️ Note: Personal fork of rpodgorny/hass-truma-inetx 
-> with custom German/English translations and profile adjustments to fit Truma Inet X pro panel with nordelettronica NE315 / NE364.
+> with custom German/English translations and profile adjustments to fit** Truma Inet X pro panel with nordelettronica NE315 / NE364**.
 > This includes solar, outdoor Lamp, indoor Light and grey water heating. Also the use of two leisure batteries is taken into account. 
 
 
