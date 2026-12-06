@@ -1,5 +1,14 @@
 # Truma iNet X (BLE) — Home Assistant integration
 
+
+
+> ⚠️ Note: Personal fork of rpodgorny/hass-truma-inetx 
+> with custom German/English translations and profile adjustments to fit Truma Inet X pro panel with nordelettronica NE315 / NE364.
+> This includes solar, outdoor Lamp, indoor Light and grey water heating. Also the use of two leisure batteries is taken into account. 
+
+
+
+
 [![HACS: custom](https://img.shields.io/badge/HACS-custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
 [![Validate](https://github.com/rpodgorny/hass-truma-inetx/actions/workflows/validate.yml/badge.svg)](https://github.com/rpodgorny/hass-truma-inetx/actions/workflows/validate.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
